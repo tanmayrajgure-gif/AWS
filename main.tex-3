@@ -1,0 +1,119 @@
+
+\documentclass{article}
+\usepackage{graphicx}
+
+\title{\textbf{\Large EXP 1}}
+\author{\textbf{ Tanmay Rajgure}}
+\date{\large August 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{\textbf{Introduction to Machine Learning}}
+
+{\large
+Machine learning is a technique that allows computers to learn from data and make decisions on their own. It is a part of Artificial Intelligence. In machine learning, computers learn from previous data and use that knowledge to make predictions or decisions.
+}
+
+\textbf{Machine learning} is used in many areas such as education, healthcare, banking, shopping websites, and social media.
+
+\subsection{\textbf{Types of Machine Learning}}
+
+There are mainly three types of machine learning:
+
+\textbf{(1) Supervised Learning}
+
+\textbf{(2) Unsupervised Learning}
+
+\textbf{(3) Reinforcement Learning}
+
+\subsection{\textbf{Supervised Learning}}
+
+\large
+Supervised learning is a type of machine learning where an algorithm is trained using labeled data. This means the input data comes with the correct output or answer.
+
+The model learns patterns from these examples and uses the learned patterns to make predictions on new data.
+
+For example, a model can be trained using information about houses and their prices. After learning from this data, the model can predict the price of a new house.
+
+\normalsize
+
+\subsubsection{\textbf{Examples of Supervised Learning}}
+
+\textbf{Some examples of supervised learning are:}
+
+(1) Email spam detection
+
+(2) House price prediction
+
+(3) Student result prediction
+
+(4) Image classification
+
+\subsection{\textbf{Unsupervised Learning}}
+
+\large
+Unsupervised learning is a type of machine learning where an algorithm analyzes unlabeled data and tries to find hidden patterns or groups in the data.
+
+In this type of learning, the computer does not get the correct answer beforehand. It tries to understand the data by finding similarities and differences.
+
+For example, an online shopping website can group customers according to their shopping habits.
+
+\normalsize
+
+\subsubsection{\textbf{Examples of Unsupervised Learning}}
+
+\textbf{Some examples of unsupervised learning are:}
+
+(1) Customer grouping
+
+(2) Finding similar products
+
+(3) Grouping similar data
+
+\subsection{\textbf{Reinforcement Learning}}
+
+\large
+Reinforcement learning is a branch of machine learning where an agent learns by interacting with an environment.
+
+The agent performs different actions and receives rewards or penalties based on those actions. The agent learns from these rewards and penalties and tries to choose better actions.
+
+For example, reinforcement learning can be used to train a computer to play games.
+
+\normalsize
+
+\subsubsection{\textbf{Examples of Reinforcement Learning}}
+
+\textbf{Some examples of reinforcement learning are:}
+
+(1) Game playing
+
+(2) Robotics
+
+(3) Self-driving systems
+
+\subsection{\textbf{Applications of Machine Learning}}
+
+\large
+Machine learning is used in many real-life applications.
+
+\textbf{Some common applications are:}
+
+(1) Voice assistants
+
+(2) Recommendation systems
+
+(3) Medical diagnosis
+
+(4) Fraud detection
+
+
+
+\normalsize
+
+\normalsize
+
+\end{document}
+```
+
