@@ -1,0 +1,131 @@
+
+\documentclass[10pt,a4paper]{article}
+
+% Packages
+\usepackage[margin=0.65in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{tabularx}
+
+% Formatting
+\definecolor{heading}{RGB}{25,55,90}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+\titleformat{\section}
+{\large\bfseries\color{heading}}
+{}{0em}{}[\titlerule]
+
+\titlespacing{\section}{0pt}{10pt}{5pt}
+
+\setlist[itemize]{
+    leftmargin=15pt,
+    noitemsep,
+    topsep=2pt
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\Huge \textbf{TANMAY RAJGURE}}\\[5pt]
+    \textbf{Computer Science \& Engineering Student}\\
+    AI \& Technology Enthusiast | Student Innovator\\[6pt]
+
+    Yavatmal, Maharashtra, India\\
+    \href{mailto:tanmayrajgure2007@gmail.com}
+    {tanmayrajgure2007@gmail.com}
+    \quad | \quad +91 9423145306\\
+    \href{https://www.linkedin.com/in/tanmay-rajgure-0925292a8/}
+    {LinkedIn Profile}
+\end{center}
+
+% Profile
+\section*{PROFILE}
+
+First-year Computer Science \& Engineering student passionate
+about Artificial Intelligence, technology, and building practical
+solutions. Interested in helping students develop AI skills through
+hands-on learning, projects, workshops, and collaborative activities.
+Experienced in working on student-led technology projects, digital
+platforms, and team-based innovation initiatives.
+
+% Education
+\section*{EDUCATION}
+
+\textbf{Symbiosis Institute of Technology, Nagpur}\\
+B.Tech -- Computer Science \& Engineering
+\hfill 2026--2030
+
+% Projects
+\section*{PROJECTS}
+
+\textbf{DigniLink -- AI-Powered Donation Platform}\\
+\textit{Marketing Strategy \& Promotional Planning | Team Project}
+
+\begin{itemize}
+    \item Contributed to developing DigniLink, a platform designed
+    to connect donors with verified NGOs, shelters, and people
+    based on their actual needs.
+
+    \item Explored how AI and location-based matching can make
+    donations more organized, transparent, and need-based.
+
+    \item Worked on the project's marketing strategy, target
+    audience, and promotional planning.
+
+    \item Collaborated with a student team to develop and present
+    the idea.
+\end{itemize}
+
+\textbf{School Website Projects}\\
+\textit{Web Development}
+
+\begin{itemize}
+    \item Built websites for a school and a neighboring school
+    to provide useful information through a simple digital platform.
+
+    \item Developed practical experience with HTML, web structure,
+    and user-focused content.
+\end{itemize}
+
+% Skills
+\section*{TECHNICAL SKILLS}
+
+\textbf{Programming:} C, Python\\
+\textbf{Web:} HTML\\
+\textbf{AI \& Technology:} AI concepts, Generative AI exploration,
+AI-powered solutions\\
+\textbf{Tools:} GitHub, LaTeX, Replit
+
+% Leadership
+\section*{LEADERSHIP \& ACTIVITIES}
+
+\begin{itemize}
+    \item Participated in entrepreneurship and innovation activities
+    focused on developing and presenting startup ideas.
+
+    \item Interested in organizing technical workshops, AI
+    demonstrations, hackathons, and peer-learning activities
+    for students.
+
+    \item Comfortable collaborating with teams and turning
+    technology ideas into practical projects.
+\end{itemize}
+
+% Interests
+\section*{INTERESTS}
+
+Artificial Intelligence | Generative AI | Software Development |
+Technology \& Innovation | Entrepreneurship | Student Communities
+
+% Strengths
+\section*{CORE STRENGTHS}
+
+Leadership | Team Collaboration | Problem Solving |
+Communication | Innovation | Learning Agility
+
+\end{document}
