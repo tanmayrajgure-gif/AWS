@@ -1,0 +1,162 @@
+
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{hyperref}
+
+% Page formatting
+\geometry{
+    left=1in,
+    right=1in,
+    top=0.8in,
+    bottom=0.8in
+}
+
+\setstretch{1.15}
+
+% Title details
+\title {\textbf{Pratical No 10 assigment under which Generative AI in Student Learning: 
+Opportunities, Challenges, and Responsible Use}}
+\author{Tanmay Rajgure}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+
+
+\section{Introduction}
+
+Artificial Intelligence (AI) is a technology that allows
+computers to perform tasks that normally require human
+intelligence. Generative AI is a type of AI that can create
+new content such as text, images, summaries, and computer
+code based on user instructions.
+
+Some popular examples of Generative AI tools include
+ChatGPT and other AI-based applications. These tools are
+becoming useful in education because they help students
+learn new concepts and find information quickly.
+
+According to UNESCO (2023), Generative AI has the potential
+to support teaching and learning, but it should be used
+with proper guidance and responsibility.
+
+\section{Opportunities of Generative AI in Student Learning}
+
+Generative AI provides many benefits to students.
+Some important opportunities are discussed below.
+
+\subsection{Personalized Learning}
+
+Generative AI can explain the same topic in different ways
+according to a student's understanding. Students can ask
+questions and receive simple explanations, examples, and
+step-by-step guidance.
+
+\subsection{Quick Access to Information}
+
+Students can use AI tools to get summaries, definitions,
+and explanations of difficult topics. This saves time
+and helps them understand their study material.
+
+\subsection{Improving Creativity}
+
+AI can help students generate new ideas for projects,
+presentations, assignments, and other academic activities.
+It can also suggest different ways to solve a problem.
+
+\subsection{Learning Support}
+
+Students can use Generative AI to practise questions,
+understand programming concepts, correct grammatical
+mistakes, and prepare for examinations.
+
+Research by Kasneci et al. (2023) also discusses the
+potential of large language models to support students
+and teachers in educational activities.
+
+\section{Challenges of Generative AI}
+
+Although Generative AI is useful, it also has some
+limitations and risks.
+
+\begin{itemize}
+    \item \textbf{Incorrect Information:}
+    AI tools may sometimes provide incorrect or misleading
+    answers. Students should verify important information.
+
+    \item \textbf{Overdependence:}
+    Students may become too dependent on AI and avoid
+    thinking and solving problems independently.
+
+    \item \textbf{Academic Dishonesty:}
+    Copying AI-generated answers directly in assignments
+    without understanding them can affect the learning
+    process.
+
+    \item \textbf{Privacy Issues:}
+    Sharing personal information or confidential academic
+    details with AI tools may create privacy risks.
+
+    \item \textbf{Lack of Original Thinking:}
+    Depending completely on AI-generated content can
+    reduce opportunities to develop independent ideas.
+\end{itemize}
+
+\section{Responsible Use of Generative AI}
+
+Students should use Generative AI as a learning assistant
+rather than a replacement for their own knowledge and
+thinking.
+
+The following steps can help students use AI responsibly:
+
+\begin{enumerate}
+    \item \textbf{Think:} Try to understand the question
+    before asking AI for help.
+
+    \item \textbf{Ask:} Use clear questions to get useful
+    explanations and examples.
+
+    \item \textbf{Check:} Verify AI-generated information
+    using textbooks and reliable sources.
+
+    \item \textbf{Understand:} Read and understand the
+    answer instead of copying it directly.
+
+    \item \textbf{Create:} Prepare your final assignment
+    or project using your own understanding and ideas.
+\end{enumerate}
+
+This approach encourages students to improve their
+knowledge while using modern technology responsibly.
+
+\section{Conclusion}
+
+Generative AI is changing the way students learn and
+complete academic activities. It provides many benefits
+such as personalized learning, quick information,
+creativity, and better understanding of difficult topics.
+
+However, it also has challenges related to incorrect
+information, privacy, overdependence, and academic
+dishonesty. Therefore, students should use AI carefully
+and responsibly.
+
+In conclusion, Generative AI should be treated as a
+supporting tool for education and not as a replacement
+for teachers or independent learning. Proper use of
+this technology can make learning more effective,
+interesting, and productive.
+
+
+    
+
+\end{document}
