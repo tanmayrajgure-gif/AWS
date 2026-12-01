@@ -1,0 +1,292 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{Madrid}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\title{Generative AI in Student Learning}
+\subtitle{Opportunities, Challenges, and Responsible Use}
+\author{Tanmay Rajgure}
+\institute{Department of Computer Science and Engineering\\
+Symbiosis Institute of Technology, Nagpur}
+\date{November 2026}
+
+\begin{document}
+\begin{frame}
+    \titlepage
+\end{frame}
+\begin{frame}{Table of Contents}
+    \tableofcontents
+\end{frame}
+\section{Introduction}
+\begin{frame}{Introduction}
+\small
+\begin{itemize}
+    \item Generative AI has changed the way students learn and
+    complete academic tasks.
+
+    \item It can generate explanations, examples, summaries,
+    programs, and other content.
+
+    \item Students use AI to understand difficult topics,
+    improve writing, and solve programming problems.
+
+    \item It provides quick support and makes learning more
+    interactive.
+
+    \item However, students should not depend completely on AI
+    because it can sometimes provide incorrect information.
+\end{itemize}
+\end{frame}
+
+\section{Literature Review}
+\begin{frame}{Literature Review}
+\small
+Previous studies discuss both the benefits and limitations
+of Generative AI in education.
+
+\begin{itemize}
+    \item Kasneci et al. (2023) discussed the opportunities
+    of large language models in education.
+
+    \item Lo (2023) explained the possible impact of ChatGPT
+    on teaching and learning.
+
+    \item Dwivedi et al. (2023) discussed the challenges
+    and implications of Generative AI.
+
+    \item UNESCO (2023) highlighted the importance of
+    responsible and human-centered AI use.
+\end{itemize}
+\end{frame}
+
+\section{Educational Benefits}
+\begin{frame}{Educational Benefits and Applications}
+\small
+\begin{itemize}
+    \item \textbf{Concept Explanation:} Helps students
+    understand difficult topics in simple language.
+
+    \item \textbf{Programming Assistance:} Provides code
+    examples and helps identify programming errors.
+
+    \item \textbf{Writing Support:} Helps improve grammar,
+    sentence structure, and clarity.
+
+    \item \textbf{Summarization:} Converts lengthy information
+    into shorter and easier notes.
+
+    \item \textbf{Brainstorming:} Helps students generate
+    ideas for projects and assignments.
+
+    \item \textbf{Revision:} Supports exam preparation
+    through explanations and examples.
+\end{itemize}
+\end{frame}
+
+\section{Limitations and Risks}
+\begin{frame}{Limitations and Risks}
+\small
+\begin{itemize}
+    \item \textbf{Incorrect Information:} AI may sometimes
+    provide wrong or misleading answers.
+
+    \item \textbf{Overdependence:} Students may depend too
+    much on AI instead of learning independently.
+
+    \item \textbf{Privacy Concerns:} Sharing personal or
+    confidential information can create risks.
+
+    \item \textbf{Reduced Problem-Solving:} Excessive use
+    may reduce opportunities to practise independent thinking.
+
+    \item \textbf{Passive Learning:} Copying answers without
+    understanding can affect the learning process.
+\end{itemize}
+\end{frame}
+
+\section{Methodology}
+\begin{frame}{Methodology}
+\small
+This presentation is based on a conceptual study and review
+of existing literature.
+
+\begin{itemize}
+    \item Review of existing research about Generative AI
+    and education.
+
+    \item Identification of common uses of AI tools
+    in student learning.
+
+    \item Study of the educational benefits and possible risks.
+
+    \item Development of a simple five-step framework
+    for responsible AI use.
+\end{itemize}
+
+The study does not involve an original student survey
+or experimental data.
+\end{frame}
+
+\section{Five-Step Framework}
+\begin{frame}{Five-Step Responsible AI Framework}
+\centering
+\small
+
+\begin{block}{A Simple Learning Process}
+\centering
+\textbf{Think}
+\(\rightarrow\)
+\textbf{Ask}
+\(\rightarrow\)
+\textbf{Check}
+\(\rightarrow\)
+\textbf{Understand}
+\(\rightarrow\)
+\textbf{Create}
+\end{block}
+
+\begin{itemize}
+    \item Think about the problem independently.
+    \item Ask AI for help when needed.
+    \item Check the information provided by AI.
+    \item Understand the explanation properly.
+    \item Create the final work using your own understanding.
+\end{itemize}
+\end{frame}
+
+\section{Results and Observations}
+\begin{frame}{Results and Observations}
+\small
+The literature review highlights the following common
+observations:
+
+\begin{table}
+\centering
+\begin{tabular}{p{4cm} p{6cm}}
+\toprule
+\textbf{Benefits} & \textbf{Challenges} \\
+\midrule
+Quick explanations & Incorrect information \\
+Writing assistance & Overdependence \\
+Programming support & Reduced independent practice \\
+Idea generation & Privacy concerns \\
+Revision support & Passive learning \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These are observations from existing literature,
+not results of a new student survey.
+\end{frame}
+
+\section{Discussion}
+\begin{frame}{Illustrative Mathematical Model}
+\small
+
+The educational value of Generative AI can be represented
+using a simple mathematical model:
+
+\[
+E = B - R
+\]
+
+Where:
+
+\begin{itemize}
+    \item \(E\) = Net educational value
+    \item \(B\) = Educational benefits
+    \item \(R\) = Associated risks
+\end{itemize}
+
+\textbf{Example:}
+
+Suppose the educational benefits are 80 and the associated
+risks are 30.
+
+\[
+E = 80 - 30 = 50
+\]
+
+This is an illustrative example, not an actual measured result.
+\end{frame}
+\begin{frame}{Implications for Students}
+\small
+\begin{itemize}
+    \item Students should first try to understand a problem
+    before asking AI for help.
+
+    \item AI-generated information should be checked
+    with reliable sources.
+
+    \item Students should understand explanations instead
+    of simply copying answers.
+
+    \item AI should be used as an additional learning
+    resource.
+
+    \item Students should follow their institution's
+    academic rules while using AI tools.
+\end{itemize}
+\end{frame}
+
+\section{Conclusion}
+\begin{frame}{Conclusion}
+\small
+\begin{itemize}
+    \item Generative AI provides useful support in student
+    learning and academic activities.
+
+    \item It helps with concept explanation, writing,
+    programming, and revision.
+
+    \item However, incorrect information, overdependence,
+    and privacy concerns should be considered.
+
+    \item The five-step framework encourages students
+    to use AI responsibly.
+
+    \item Generative AI should be used as a learning aid,
+    not as a replacement for independent thinking.
+\end{itemize}
+\end{frame}
+\begin{frame}{References}
+\footnotesize
+\begin{thebibliography}{9}
+
+\bibitem{kasneci}
+Kasneci et al. (2023).
+ChatGPT for good? On opportunities and challenges of
+large language models for education.
+Learning and Individual Differences, 103, 102274.
+
+\bibitem{lo}
+Lo (2023).
+What is the impact of ChatGPT on education?
+A rapid review of the literature.
+Education Sciences, 13(4), 410.
+
+\bibitem{dwivedi}
+Dwivedi et al. (2023).
+So what if ChatGPT wrote it?
+International Journal of Information Management, 71, 102642.
+
+\bibitem{unesco}
+UNESCO (2023).
+Guidance for Generative AI in Education and Research.
+UNESCO, Paris.
+
+\bibitem{tlili}
+Tlili et al. (2023).
+ChatGPT as a case study of using chatbots in education.
+Smart Learning Environments, 10, 15.
+
+\end{thebibliography}
+\end{frame}
+\begin{frame}
+    \centering
+    \Huge \textbf{Thank You!}
+
+\end{frame}
+
+\end{document}
