@@ -1,0 +1,170 @@
+\documentclass[10pt, a4paper, landscape]{article}
+\usepackage[a4paper, landscape, margin=1.1cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{hyperref}
+
+\definecolor{navy}{HTML}{1E3A8A}
+\definecolor{teal}{HTML}{0F766E}
+\definecolor{amber}{HTML}{B45309}
+\definecolor{slate}{HTML}{334155}
+\definecolor{lightbg}{HTML}{F8FAFC}
+\definecolor{tintblue}{HTML}{EFF6FF}
+\definecolor{tintteal}{HTML}{F0FDFA}
+\definecolor{bordergray}{HTML}{CBD5E1}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+\begin{document}
+
+% --- TOP POSTER BANNER ---
+\noindent
+\fcolorbox{navy}{navy}{%
+\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{%
+    \vspace{4pt}
+    \centering
+    {\LARGE \textbf{\color{white} Generative AI in Student Learning: Opportunities, Challenges, and Responsible Use}}\\[4pt]
+    {\normalsize \textbf{\color{tintblue} Tanmay Rajgure} \quad $|$ \quad \color{white} Department of Computer Science and Engineering, Symbiosis Institute of Technology, Nagpur}\\[2pt]
+    {\footnotesize \color{tintblue} Keywords: Generative AI $\cdot$ Artificial Intelligence in Education $\cdot$ Student Learning $\cdot$ ChatGPT $\cdot$ Academic Integrity $\cdot$ Responsible AI}
+    \vspace{4pt}
+}%
+}
+
+\vspace{6pt}
+
+% --- THREE-COLUMN TECHNICAL POSTER GRID ---
+\noindent
+\begin{minipage}[t]{8.6cm}
+    % 1. Overview & Motivation
+    \fcolorbox{bordergray}{tintblue}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \textbf{\color{navy} 1. OVERVIEW \& MOTIVATION}\\[2pt]
+        \small\color{slate}
+        Generative AI systems respond to queries with tailored explanations, code, and summaries, transforming how students study. While these tools accelerate concept exploration and revision, uncritical reliance risks factual hallucinations, privacy exposure, and academic dishonesty. This work proposes a structured, student-centered workflow that preserves active learning and intellectual ownership.
+    }}
+    
+    \vspace{6pt}
+    
+    % 2. Common Student Applications
+    \fcolorbox{bordergray}{white}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \textbf{\color{navy} 2. COMMON STUDENT APPLICATIONS}\\[3pt]
+        \footnotesize
+        \begin{tabular}{@{}p{2.3cm} p{5.5cm}@{}}
+            \toprule
+            \textbf{Application} & \textbf{Typical Student Use} \\
+            \midrule
+            \textbf{Concept Help} & Breaking complex topics into simpler steps \\
+            \textbf{Writing} & Improving grammar, structure, and clarity \\
+            \textbf{Programming} & Debugging errors and exploring solutions \\
+            \textbf{Summarization} & Extracting key ideas from long readings \\
+            \textbf{Brainstorming} & Generating project ideas and approaches \\
+            \textbf{Revision} & Creating practice questions for exam prep \\
+            \bottomrule
+        \end{tabular}
+    }}
+    
+    \vspace{6pt}
+    
+    % 3. Key References
+    \fcolorbox{bordergray}{lightbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \textbf{\color{navy} 3. KEY REFERENCES}\\[2pt]
+        \scriptsize\color{slate}
+        \begin{enumerate}[leftmargin=1.4em, itemsep=1pt, topsep=1pt]
+            \item E. Kasneci et al., \textit{Learning and Individual Differences}, 103, 2023.
+            \item C. K. Lo, \textit{Education Sciences}, 13(4), 410, 2023.
+            \item Y. K. Dwivedi et al., \textit{Int. J. Inf. Manag.}, 71, 2023.
+            \item UNESCO, \textit{Guidance for Generative AI in Education}, 2023.
+        \end{enumerate}
+    }}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{9.1cm}
+    % 4. Five-Step Responsible AI Framework
+    \fcolorbox{teal}{tintteal}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \textbf{\color{teal} 4. FIVE-STEP RESPONSIBLE AI FRAMEWORK}\\[2pt]
+        \footnotesize\color{slate}
+        A human-in-the-loop workflow keeping students actively engaged:\\[3pt]
+        \begin{tabular}{@{}p{2.2cm} p{6.1cm}@{}}
+            \textbf{\color{teal} 1. THINK} & Attempt the problem independently first to identify knowledge gaps before consulting AI. \\[3pt]
+            \textbf{\color{teal} 2. ASK} & Query AI for targeted clarification, alternative methods, or worked examples. \\[3pt]
+            \textbf{\color{teal} 3. CHECK} & Verify facts, calculations, and citations against reliable academic sources. \\[3pt]
+            \textbf{\color{teal} 4. UNDERSTAND} & Internalize the logic and explain the concept in your own words without copying. \\[3pt]
+            \textbf{\color{teal} 5. CREATE} & Produce the final assignment or code independently within institutional rules. \\
+        \end{tabular}
+    }}
+    
+    \vspace{6pt}
+    
+    % 5. Illustrative Conceptual Model
+    \fcolorbox{bordergray}{white}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \textbf{\color{navy} 5. ILLUSTRATIVE CONCEPTUAL MODEL}\\[3pt]
+        \footnotesize\color{slate}
+        \textbf{Net Educational Effect ($E$):} Balances perceived educational gains ($B$) against associated academic risks ($R$):\\[4pt]
+        \hspace*{1em}$\displaystyle E = B - R \quad (\text{e.g., } B=80,\; R=30 \Rightarrow E = 50)$\\[6pt]
+        \textbf{Adoption Rate ($P$):} Measures tool usage among $N$ active users in a cohort of size $T$:\\[4pt]
+        \hspace*{1em}$\displaystyle P = \frac{N}{T} \times 100 \quad (\text{e.g., } \frac{40}{100} \times 100 = 40\%)$\\[6pt]
+        \scriptsize\textit{Note: Hypothetical values illustrate conceptual trade-offs for future empirical calibration.}
+    }}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{8.8cm}
+    % 6. Benefits vs. Risks Matrix
+    \fcolorbox{bordergray}{white}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \textbf{\color{navy} 6. BENEFITS VS. RISKS MATRIX}\\[3pt]
+        \footnotesize
+        \begin{tabular}{@{}p{3.9cm} | p{3.9cm}@{}}
+            \toprule
+            \textbf{\color{teal} Potential Benefits} & \textbf{\color{amber} Potential Risks} \\
+            \midrule
+            Personalized explanations & Excessive AI dependence \\
+            Immediate feedback & Hallucinated information \\
+            Writing \& grammar aid & Academic integrity breach \\
+            Programming support & Weak problem-solving \\
+            Rapid idea generation & Data privacy exposure \\
+            Flexible exam revision & Passive learning habits \\
+            \bottomrule
+        \end{tabular}
+    }}
+    
+    \vspace{6pt}
+    
+    % 7. Implications & Future Scope
+    \fcolorbox{bordergray}{lightbg}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \textbf{\color{navy} 7. IMPLICATIONS \& KEY TAKEAWAYS}\\[2pt]
+        \footnotesize\color{slate}
+        \begin{itemize}[leftmargin=1.2em, itemsep=2pt, topsep=1pt]
+            \item \textbf{Learning Aid, Not Shortcut:} AI adds value only when used to deepen comprehension rather than bypass effort.
+            \item \textbf{Critical Verification:} Students must treat generated outputs as drafts requiring fact-checking.
+            \item \textbf{Institutional Clarity:} Clear academic guidelines are needed to define permissible AI assistance.
+            \item \textbf{Future Work:} Empirical classroom studies to measure comprehension gains using the 5-step model.
+        \end{itemize}
+    }}
+    
+    \vspace{6pt}
+    
+    % 8. Conclusion Callout
+    \fcolorbox{navy}{navy}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \centering
+        \footnotesize\color{white}
+        \textbf{CORE CONCLUSION:} Responsible AI integration relies on active student thinking, verification, and accountability.
+    }}
+\end{minipage}
+
+\end{document}
