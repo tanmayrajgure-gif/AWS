@@ -1,0 +1,90 @@
+
+\documentclass{article}
+
+\usepackage{geometry}
+\usepackage{setspace}
+
+\begin{document}
+
+\title{\textbf{AI in Day-to-Day Life}}
+\author{Tanmay}
+\date{\today}
+
+\maketitle
+
+\section{Introduction}
+
+Artificial Intelligence (AI) has become an important part of our daily lives.
+It helps us perform many tasks faster and more easily. AI is used in
+smartphones, education, shopping, entertainment, and many other areas.
+
+\section{Uses of AI}
+
+\textbf{Smartphones}
+
+AI is used in smartphones for face recognition, voice assistants,
+camera features, and autocorrect.
+
+\textbf{Online Shopping}
+
+Shopping websites use AI to recommend products based on our interests
+and previous searches.
+
+\textbf{Education}
+
+AI tools can help students understand difficult topics, find information,
+and improve their learning.
+
+\textbf{Entertainment}
+
+Applications such as YouTube and Netflix use AI to recommend videos,
+movies, and songs according to our interests.
+
+\section{Impact of AI}
+
+\textbf{AI makes everyday tasks easier.}
+
+\textit{AI can help us save time.}
+
+\underline{AI is becoming a part of our daily life.}
+
+{\Large Artificial Intelligence}
+
+{\small AI is used in many different applications.}
+
+AI can save time and make many everyday activities more convenient.
+
+\vspace{1cm}
+
+AI is also helping people in education, communication, shopping,
+and entertainment.
+
+\begin{spacing}{1.5}
+Artificial Intelligence is developing rapidly and becoming more useful
+in our everyday activities.
+\end{spacing}
+
+\section{AI and Technology}
+
+\begin{flushleft}
+AI is useful in many areas of daily life.
+\end{flushleft}
+
+\begin{center}
+Artificial Intelligence is everywhere.
+\end{center}
+
+\begin{flushright}
+Technology is changing the way we live.
+\end{flushright}
+
+\section{Conclusion}
+
+Thus we have successfully created simple document using latex for basic typography: Fonts,spacing and layouts
+
+submitted by:- Tanmay Rajgure
+
+PRN:- 26070521238
+
+\end{document}
+```
